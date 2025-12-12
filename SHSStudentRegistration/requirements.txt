@@ -1,0 +1,3 @@
+PyQt6==6.*
+mysql-connector-python==8.*
+bcrypt==4.*
